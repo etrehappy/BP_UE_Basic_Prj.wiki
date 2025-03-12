@@ -47,14 +47,14 @@ Fantasy, action-advanture
 ### Развязка  
 После финального испытания герой понимает, что он был обманут. Магия башни истощается, мир вокруш угосает. 
 
-# Mechanics
+# 3. Mechanics
 - взаимодействие с NPC
 - решение головоломок
 - сражение с ботами
 - преобразование локации
 - инвентарь
 
-# Concept art\Moodboard
+# 4. Concept art\Ref
 <div style="text-align: center;">
     <img src="https://www.polyart.io/wp-content/uploads/2023/02/Screenshot_99_1920.jpg" alt="" width="480" height="270">
 </div>
