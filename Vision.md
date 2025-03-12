@@ -59,8 +59,8 @@ Fantasy, action-advanture
     <img src="https://www.polyart.io/wp-content/uploads/2023/02/Screenshot_99_1920.jpg" alt="" width="480" height="270">
 </div>
 <div style="text-align: center;">
-    <img src="https://www.polyart.io/wp-content/uploads/2023/02/Screenshot_8_1920.jpg" alt="" width="480" height="270">
+    <img src="https://www.polyart.io/wp-content/uploads/2023/02/Screenshot_8_1920.png" alt="" width="480" height="270">
 </div>
 <div style="text-align: center;">
-    <img src="https://www.polyart.io/wp-content/uploads/2023/02/Screenshot_23_1920.jpg" alt="" width="480" height="270">
+    <img src="https://www.polyart.io/wp-content/uploads/2023/02/Screenshot_23_1920.png" alt="" width="480" height="270">
 </div>
